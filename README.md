@@ -17,6 +17,15 @@ for any educational channel.
 - Where do viewers come from (**traffic sources** and **countries**)?
 - How do views and subscribers change **month by month**?
 
+## Example output (synthetic data)
+
+![Views by subject](charts/views_by_subject.png)
+![Views by grade band](charts/views_by_grade_band.png)
+![Retention by video length](charts/retention_by_duration.png)
+![Monthly trend](charts/monthly_trend.png)
+
+The full written summary is in [`report.md`](report.md).
+
 ## Project structure
 
 ```
@@ -77,6 +86,11 @@ Expected files: `video_stats.csv`, `monthly_stats.csv`, `country_views.csv`
 ## Tools
 
 Python, pandas, matplotlib.
+
+## Related learning
+
+- Completed the course *Regression Analysis: Simplify Complex Data Relationships* (3 hours, Google Career Certificates content) via Maktabkhooneh, November 2026. [Certificate](PASTE-YOUR-CERTIFICATE-LINK-HERE)
+- Completed the course *Data Analysis With Pandas And NumPy In Python* (4 hours) via Maktabkhooneh, November 2026. [Certificate](https://maktabkhooneh.org/certificates/MK-HGAUYA)
 
 ## Author
 
