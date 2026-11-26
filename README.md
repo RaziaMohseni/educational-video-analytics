@@ -89,7 +89,7 @@ Python, pandas, matplotlib.
 
 ## Related learning
 
-- Completed the course *Regression Analysis: Simplify Complex Data Relationships* (3 hours, Google Career Certificates content) via Maktabkhooneh, November 2026. [Certificate](PASTE-YOUR-CERTIFICATE-LINK-HERE)
+- Completed the course *Regression Analysis: Simplify Complex Data Relationships* (3 hours, Google Career Certificates content) via Maktabkhooneh, November 2026. [Certificate](https://maktabkhooneh.org/certificates/MK-RRV۶۵Z)
 - Completed the course *Data Analysis With Pandas And NumPy In Python* (4 hours) via Maktabkhooneh, November 2026. [Certificate](https://maktabkhooneh.org/certificates/MK-HGAUYA)
 
 ## Author
