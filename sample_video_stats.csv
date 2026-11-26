@@ -1,0 +1,121 @@
+video_id,grade_band,subject,language,duration_min,published,views_first_30d,avg_view_pct,watch_hours_first_30d,top_traffic_source
+V001,10-12,Biology,Pashto,11.9,2026-03-27,56,49.5,5.5,External (WhatsApp/Facebook)
+V002,10-12,Chemistry,Dari,11.6,2025-12-13,545,58.1,61.2,External (WhatsApp/Facebook)
+V003,4-6,Dari literature,Dari,5.6,2026-01-15,350,64.6,21.0,External (WhatsApp/Facebook)
+V004,4-6,Mathematics,Pashto,6.9,2026-09-20,221,66.5,16.9,YouTube search
+V005,1-3,Science,Dari,6.9,2026-06-16,151,58.4,10.2,Suggested videos
+V006,1-3,Dari literature,Dari,5.9,2025-12-14,238,69.0,16.1,External (WhatsApp/Facebook)
+V007,7-9,Mathematics,Pashto,9.0,2026-02-13,369,62.2,34.3,External (WhatsApp/Facebook)
+V008,1-3,Science,Dari,9.2,2026-01-06,336,51.9,26.6,External (WhatsApp/Facebook)
+V009,7-9,Chemistry,Dari,14.8,2026-05-09,159,59.6,23.4,Suggested videos
+V010,10-12,Chemistry,Dari,10.9,2026-05-31,551,56.5,56.3,Suggested videos
+V011,4-6,Mathematics,Pashto,5.2,2026-03-17,149,68.4,8.8,YouTube search
+V012,7-9,Mathematics,Dari,10.5,2026-05-05,391,61.8,42.2,YouTube search
+V013,1-3,Mathematics,Dari,9.9,2025-11-30,233,59.8,23.0,YouTube search
+V014,7-9,Chemistry,Dari,6.9,2026-03-29,276,53.2,16.9,YouTube search
+V015,1-3,Dari literature,Pashto,5.7,2026-09-17,81,72.6,5.6,External (WhatsApp/Facebook)
+V016,7-9,Biology,Dari,5.6,2026-03-30,230,69.9,15.0,YouTube search
+V017,4-6,Science,Dari,4.6,2026-05-12,284,62.9,13.6,Suggested videos
+V018,7-9,Mathematics,Dari,5.4,2026-05-14,551,66.4,33.1,Suggested videos
+V019,4-6,Dari literature,Dari,5.1,2025-12-19,120,59.9,6.1,Suggested videos
+V020,4-6,Dari literature,Dari,4.5,2026-05-16,92,68.0,4.7,YouTube search
+V021,7-9,Biology,Pashto,5.5,2026-04-13,45,66.6,2.7,YouTube search
+V022,7-9,Dari literature,Dari,12.5,2026-03-27,253,55.6,29.3,Suggested videos
+V023,1-3,Dari literature,Dari,9.1,2026-06-12,522,61.4,48.8,YouTube search
+V024,10-12,Dari literature,Dari,6.1,2026-01-16,1091,59.3,65.9,External (WhatsApp/Facebook)
+V025,4-6,Mathematics,Dari,7.7,2026-09-14,394,58.5,29.4,YouTube search
+V026,1-3,Mathematics,Pashto,8.7,2026-03-25,686,62.1,62.1,External (WhatsApp/Facebook)
+V027,7-9,Chemistry,Dari,6.9,2026-02-14,633,65.9,48.1,External (WhatsApp/Facebook)
+V028,4-6,Mathematics,Dari,15.8,2026-09-08,1355,51.6,184.0,YouTube search
+V029,7-9,Biology,Dari,5.7,2026-08-19,458,62.4,27.2,Suggested videos
+V030,1-3,Science,Dari,8.5,2025-11-05,339,49.1,23.5,Suggested videos
+V031,7-9,Biology,Dari,7.1,2026-05-13,554,55.1,36.3,YouTube search
+V032,1-3,Dari literature,Dari,7.2,2026-09-05,305,66.2,24.1,Direct / playlist
+V033,4-6,Science,Dari,9.0,2026-09-04,306,54.3,24.9,YouTube search
+V034,4-6,Mathematics,Dari,5.8,2026-09-18,331,55.9,17.9,External (WhatsApp/Facebook)
+V035,1-3,Dari literature,Pashto,6.3,2025-12-07,23,63.1,1.5,Suggested videos
+V036,10-12,Biology,Dari,5.8,2026-05-20,296,54.2,15.4,Suggested videos
+V037,4-6,Mathematics,Dari,17.0,2026-01-18,3099,44.1,388.2,Suggested videos
+V038,1-3,Mathematics,Dari,7.4,2026-08-02,559,65.3,45.1,YouTube search
+V039,1-3,Dari literature,Dari,7.3,2025-12-09,178,59.5,12.9,Suggested videos
+V040,7-9,Dari literature,Dari,8.3,2026-03-12,227,57.3,18.1,YouTube search
+V041,1-3,Science,Dari,15.3,2026-01-18,283,48.6,35.1,YouTube search
+V042,7-9,Dari literature,Pashto,9.1,2025-12-04,222,50.2,16.9,External (WhatsApp/Facebook)
+V043,10-12,Physics,Pashto,9.1,2026-09-23,280,59.0,25.0,YouTube search
+V044,7-9,Physics,Pashto,3.0,2026-04-21,211,69.1,7.3,YouTube search
+V045,1-3,Dari literature,Dari,16.3,2026-04-09,51,57.2,7.9,YouTube search
+V046,4-6,Mathematics,Dari,13.7,2026-06-17,609,65.5,91.3,YouTube search
+V047,7-9,Dari literature,Dari,11.4,2026-08-10,184,58.4,20.4,YouTube search
+V048,7-9,Mathematics,Dari,7.6,2026-01-07,1105,67.0,93.4,External (WhatsApp/Facebook)
+V049,1-3,Dari literature,Dari,5.1,2026-09-08,105,74.5,6.7,External (WhatsApp/Facebook)
+V050,10-12,Dari literature,Dari,5.0,2026-09-12,153,67.4,8.6,Suggested videos
+V051,7-9,Chemistry,Dari,8.4,2026-04-05,390,71.2,38.9,Suggested videos
+V052,10-12,Dari literature,Dari,14.7,2025-12-10,318,59.0,46.1,External (WhatsApp/Facebook)
+V053,7-9,Biology,Pashto,9.0,2026-02-20,247,55.7,20.5,YouTube search
+V054,1-3,Science,Pashto,5.3,2025-12-20,138,74.1,9.1,Suggested videos
+V055,10-12,Physics,Dari,8.2,2026-07-18,980,66.9,89.6,Direct / playlist
+V056,1-3,Mathematics,Dari,3.7,2026-08-11,997,64.5,39.2,YouTube search
+V057,7-9,Biology,Dari,4.3,2026-08-02,167,69.1,8.3,Direct / playlist
+V058,10-12,Chemistry,Pashto,8.3,2025-12-07,159,64.3,14.2,YouTube search
+V059,10-12,Mathematics,Dari,11.1,2026-06-10,619,61.5,70.2,YouTube search
+V060,1-3,Science,Dari,7.0,2026-07-17,311,61.6,22.3,YouTube search
+V061,1-3,Science,Pashto,4.5,2026-05-21,29,62.1,1.4,External (WhatsApp/Facebook)
+V062,10-12,Mathematics,Dari,13.9,2026-07-16,502,63.1,73.3,Suggested videos
+V063,10-12,Chemistry,Dari,5.7,2025-12-22,246,69.6,16.3,Direct / playlist
+V064,7-9,Chemistry,Dari,9.9,2025-11-19,266,48.8,21.3,YouTube search
+V065,1-3,Science,Pashto,6.3,2026-01-01,204,62.9,13.4,Suggested videos
+V066,1-3,Mathematics,Dari,4.5,2026-09-12,684,64.2,33.1,Direct / playlist
+V067,1-3,Dari literature,Dari,17.8,2026-04-19,648,50.6,97.4,YouTube search
+V068,4-6,Dari literature,Dari,8.1,2026-03-23,235,56.9,18.0,YouTube search
+V069,7-9,Biology,Dari,7.3,2026-02-14,1133,69.5,95.3,Suggested videos
+V070,7-9,Chemistry,Dari,8.8,2026-06-22,450,59.0,38.9,Suggested videos
+V071,4-6,Dari literature,Dari,8.9,2026-05-28,516,61.4,47.2,Direct / playlist
+V072,7-9,Biology,Dari,9.7,2026-04-23,160,64.0,16.5,External (WhatsApp/Facebook)
+V073,1-3,Mathematics,Dari,7.2,2026-02-02,624,52.0,39.0,YouTube search
+V074,10-12,Biology,Dari,11.7,2026-08-13,191,48.6,18.1,YouTube search
+V075,10-12,Mathematics,Dari,6.5,2026-09-28,730,54.4,43.2,YouTube search
+V076,7-9,Physics,Dari,9.4,2025-11-04,569,56.2,50.0,External (WhatsApp/Facebook)
+V077,10-12,Dari literature,Pashto,13.9,2026-05-05,150,63.3,22.1,YouTube search
+V078,1-3,Science,Dari,15.3,2026-07-10,167,47.6,20.2,Direct / playlist
+V079,1-3,Dari literature,Dari,6.6,2026-01-17,338,49.3,18.3,YouTube search
+V080,4-6,Science,Dari,7.6,2026-08-08,226,61.5,17.6,YouTube search
+V081,4-6,Science,Dari,9.5,2026-04-29,399,61.9,39.2,External (WhatsApp/Facebook)
+V082,7-9,Chemistry,Dari,5.4,2026-08-30,122,59.8,6.6,YouTube search
+V083,10-12,Biology,Dari,11.7,2026-05-30,530,56.6,58.5,Direct / playlist
+V084,4-6,Dari literature,Dari,7.9,2026-02-11,227,56.7,17.0,Suggested videos
+V085,10-12,Dari literature,Dari,7.4,2026-05-26,317,48.3,18.8,Direct / playlist
+V086,10-12,Chemistry,Dari,18.2,2026-08-16,138,44.8,18.7,External (WhatsApp/Facebook)
+V087,10-12,Mathematics,Dari,16.9,2026-09-24,165,43.6,20.3,External (WhatsApp/Facebook)
+V088,7-9,Dari literature,Dari,4.0,2026-09-25,325,63.3,13.8,YouTube search
+V089,7-9,Chemistry,Pashto,11.1,2026-07-26,279,48.2,24.8,YouTube search
+V090,1-3,Science,Dari,9.8,2026-06-13,123,52.2,10.4,External (WhatsApp/Facebook)
+V091,1-3,Science,Dari,6.8,2026-01-18,221,65.0,16.4,External (WhatsApp/Facebook)
+V092,1-3,Science,Pashto,14.1,2026-03-14,73,40.2,6.9,YouTube search
+V093,10-12,Dari literature,Dari,7.2,2026-02-08,201,61.8,14.9,YouTube search
+V094,1-3,Science,Dari,10.8,2026-02-22,910,59.7,97.8,Suggested videos
+V095,1-3,Mathematics,Pashto,4.9,2026-05-11,67,66.7,3.7,Direct / playlist
+V096,7-9,Physics,Dari,5.3,2025-12-15,538,67.2,31.7,Suggested videos
+V097,7-9,Dari literature,Dari,4.2,2026-02-23,224,61.2,9.5,YouTube search
+V098,10-12,Physics,Dari,9.9,2026-01-18,268,44.3,19.6,Suggested videos
+V099,7-9,Mathematics,Dari,11.4,2026-02-08,621,72.2,85.3,Suggested videos
+V100,10-12,Chemistry,Dari,10.5,2026-07-20,759,55.9,74.1,External (WhatsApp/Facebook)
+V101,10-12,Physics,Dari,11.2,2026-07-21,1103,55.4,114.1,Direct / playlist
+V102,7-9,Dari literature,Dari,3.3,2026-03-25,127,62.9,4.4,YouTube search
+V103,1-3,Science,Dari,12.7,2026-04-01,182,50.1,19.4,YouTube search
+V104,1-3,Science,Dari,10.2,2026-06-21,185,63.2,19.9,YouTube search
+V105,1-3,Dari literature,Dari,7.5,2026-08-15,64,53.2,4.3,Suggested videos
+V106,10-12,Chemistry,Dari,12.8,2026-08-08,64,47.2,6.5,External (WhatsApp/Facebook)
+V107,4-6,Science,Pashto,5.2,2026-02-19,86,68.1,5.1,YouTube search
+V108,1-3,Mathematics,Pashto,8.7,2025-12-17,391,66.0,37.4,YouTube search
+V109,7-9,Chemistry,Dari,5.4,2026-01-20,79,65.7,4.7,External (WhatsApp/Facebook)
+V110,7-9,Chemistry,Dari,5.7,2025-12-25,294,62.9,17.6,Suggested videos
+V111,7-9,Dari literature,Dari,5.7,2026-09-24,413,68.7,26.7,Suggested videos
+V112,4-6,Dari literature,Dari,10.5,2026-03-18,240,48.3,20.3,YouTube search
+V113,1-3,Dari literature,Dari,16.3,2026-06-30,392,53.6,57.1,Suggested videos
+V114,1-3,Science,Dari,9.6,2025-12-18,225,52.3,18.8,YouTube search
+V115,1-3,Dari literature,Dari,8.2,2026-09-27,180,62.0,15.3,Suggested videos
+V116,7-9,Mathematics,Dari,5.0,2026-01-30,696,68.0,39.1,External (WhatsApp/Facebook)
+V117,1-3,Mathematics,Dari,12.3,2026-05-18,333,51.8,35.4,Suggested videos
+V118,4-6,Science,Dari,12.7,2026-06-14,246,48.9,25.4,Suggested videos
+V119,7-9,Dari literature,Dari,9.0,2025-11-05,159,57.0,13.6,External (WhatsApp/Facebook)
+V120,4-6,Mathematics,Dari,5.2,2026-06-16,289,74.0,18.5,External (WhatsApp/Facebook)
